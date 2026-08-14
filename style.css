@@ -1,0 +1,226 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* Navigation */
+
+header {
+    background: #0b1f3a;
+    color: white;
+    padding: 15px 8%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #f5c542;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #f5c542;
+}
+
+
+/* Hero Section */
+
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 10%;
+    background: linear-gradient(
+        135deg,
+        #0b1f3a,
+        #163d6b
+    );
+    color:white;
+}
+
+
+.hero img {
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #f5c542;
+}
+
+
+.hero h1 {
+    font-size:45px;
+}
+
+.hero span {
+    color:#f5c542;
+}
+
+
+/* Sections */
+
+section {
+    padding:80px 10%;
+}
+
+
+.title {
+    text-align:center;
+    font-size:35px;
+    color:#0b1f3a;
+    margin-bottom:30px;
+}
+
+
+/* Cards */
+
+.card-container {
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+    justify-content:center;
+}
+
+
+.card {
+    background:white;
+    width:300px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+
+.card h3 {
+    color:#0b1f3a;
+    margin-bottom:10px;
+}
+
+
+/* Skills */
+
+.skill {
+    margin:20px 0;
+}
+
+.progress {
+    background:#ddd;
+    border-radius:20px;
+}
+
+.progress div {
+    background:#f5c542;
+    padding:10px;
+    border-radius:20px;
+}
+
+
+/* Certificate */
+
+.certificate img {
+    width:80%;
+    max-width:700px;
+    display:block;
+    margin:auto;
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+
+/* Contact */
+
+.contact a {
+    color:#0b1f3a;
+    text-decoration:none;
+}
+
+
+/* Footer */
+
+footer {
+    background:#0b1f3a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+
+/* Buttons */
+
+.btn {
+    display:inline-block;
+    background:#f5c542;
+    color:#0b1f3a;
+    padding:12px 25px;
+    border-radius:25px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+nav {
+    flex-direction:column;
+}
+
+nav ul {
+    flex-direction:column;
+    text-align:center;
+}
+
+
+.hero {
+    flex-direction:column;
+    text-align:center;
+}
+
+
+.hero h1 {
+    font-size:32px;
+}
+
+
+.hero img {
+    width:200px;
+    height:200px;
+}
+
+
+}
